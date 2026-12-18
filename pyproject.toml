@@ -73,7 +73,7 @@ lint = [
     # renovate: datasource=pypi depName=interrogate
     "interrogate==1.7.0",
     # renovate: datasource=pypi depName=ruff
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     # renovate: datasource=pypi depName=rumdl
     "rumdl==0.4.2",
     # renovate: datasource=pypi depName=ty
